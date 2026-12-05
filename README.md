@@ -3,6 +3,7 @@
 「更好的标准模式」的本体：一个 Agent 预置 + 一个侧栏指令开关面板。
 
 ## 安装
+<img width="897" height="234" alt="image" src="https://github.com/user-attachments/assets/d178770f-4b1f-48a2-bee8-8242a665988c" />
 
 1. 打开 DSH 的 **Plugins → Add plugin**。
 2. 粘贴仓库地址：
