@@ -1,9 +1,16 @@
 # better-standard
 
 「更好的标准模式」的本体：一个 Agent 预置 + 一个侧栏指令开关面板。
+1.输入胶囊了优化：现在图片可直接提交为胶囊形式，更好的让图片插入文本内部
+<img width="897" height="234" alt="image" src="https://github.com/user-attachments/assets/d178770f-4b1f-48a2-bee8-8242a665988c" />
+2.图片删除优化：现在图片删除会有提示保护，同时可以在文本处“delete”和“点击图片×号”进行删除
+<img width="897" height="264" alt="image" src="https://github.com/user-attachments/assets/7a7ec7ac-521c-4178-ab83-cf886cfc3277" />
+<img width="892" height="126" alt="image" src="https://github.com/user-attachments/assets/15ddb33d-b6e5-47d0-9cac-cc7af98a69c8" />
+3.可自定义的指令面板：指令面板可以自定义选项进行开启和关闭，只显示需要和常用的
+<img width="1568" height="875" alt="image" src="https://github.com/user-attachments/assets/2874b15d-7714-419a-a527-ad4abee1f1bd" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/6d5b049c-484d-4cfa-bf29-6609b52e9284" />
 
 ## 安装
-<img width="897" height="234" alt="image" src="https://github.com/user-attachments/assets/d178770f-4b1f-48a2-bee8-8242a665988c" />
 
 1. 打开 DSH 的 **Plugins → Add plugin**。
 2. 粘贴仓库地址：
