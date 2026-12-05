@@ -1,0 +1,53 @@
+{
+  "name": "better-standard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "更好的标准模式：standard 预置的能力面 + 一组可开关的交互指令（侧栏面板管理）。",
+  "license": "MIT",
+  "author": "YHHS203",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YHHS203/dsh-better-standard.git"
+  },
+  "homepage": "https://github.com/YHHS203/dsh-better-standard#readme",
+  "bugs": {
+    "url": "https://github.com/YHHS203/dsh-better-standard/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "agent-preset",
+    "mermaid"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./catalog.js": "./catalog.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.mermaid.js",
+    "catalog.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

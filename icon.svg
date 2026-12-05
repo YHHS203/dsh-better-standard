@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="更好的标准模式">
+  <rect width="96" height="96" rx="22" fill="#047857"/>
+  <path d="M36.7 22H59.3L77.6 38.8L48 79L18.4 38.8Z" fill="#ffffff"/>
+  <path d="M36.7 22H59.3L77.6 38.8H18.4Z" fill="#d1fae5"/>
+  <g fill="none" stroke="#047857" stroke-width="2" stroke-linejoin="round" opacity=".5">
+    <path d="M18.4 38.8H77.6"/>
+    <path d="M31.1 38.8 48 79l16.9-40.2"/>
+    <path d="M36.7 22 31.1 38.8"/>
+    <path d="M59.3 22 64.9 38.8"/>
+  </g>
+</svg>

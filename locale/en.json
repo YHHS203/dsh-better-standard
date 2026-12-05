@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Better standard",
+    "description": "The standard preset's capabilities plus toggleable slash commands (/ask, /review, /test, /explain and more), managed from a sidebar panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}

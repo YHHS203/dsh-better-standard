@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "更好的标准模式",
+    "description": "standard 预置的能力面，加一组可开关的交互指令（/ask、/review、/test、/explain 等），开关在左侧栏面板里管理。",
+    "detail": "docs/DETAIL.md"
+  }
+}
