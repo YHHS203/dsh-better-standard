@@ -759,6 +759,21 @@ export function apply(ctx) {
   }
 
   /**
+   * 问宿主要一次准入：Host/Origin 栅栏 + 浏览器/API 凭据。
+   * 面板自己是同源 fetch，凭据由浏览器自动带上，正常使用不受影响；
+   * DNS rebinding、跨站页面（包括 Origin: null 的沙箱 iframe）、
+   * 直接连本机端口的其他进程，都在这里被挡掉。
+   * 返回 true 表示已经写好拒绝响应，调用方直接返回即可。
+   */
+  function rejectedByHost(connection, req, res) {
+    if (connection === undefined || typeof connection.requestRejection !== 'function') return false
+    const rejection = connection.requestRejection(req)
+    if (rejection === undefined) return false
+    sendJson(res, rejection, { ok: false, error: rejection === 401 ? '没有通过宿主认证' : '请求来源不被宿主信任' })
+    return true
+  }
+
+  /**
    * 只接 application/json。
    * 浏览器对跨站 text/plain 不做预检，如果不看 content-type，
    * 任意网页都能往本机接口塞一段 JSON；这里把那条路堵掉。
@@ -973,11 +988,12 @@ export function apply(ctx) {
     sendJson(res, 404, { ok: false, error: `未知接口：${sub}` })
   }
 
-  ctx.inject(['webServer'], (scope) => {
+  ctx.inject(['webServer', 'connection'], (scope) => {
     scope.effect(() => scope.webServer.register({
       kind: 'prefix',
       path: PREFIX,
       handler: (req, res) => {
+        if (rejectedByHost(scope.connection, req, res)) return
         handle(req, res).catch((error) => {
           try {
             sendJson(res, statusOf(error), { ok: false, error: describe(error) })
