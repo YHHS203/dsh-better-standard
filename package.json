@@ -1,6 +1,6 @@
 {
   "name": "better-standard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "更好的标准模式：standard 预置的能力面 + 一组可开关的交互指令（侧栏面板管理）。",
   "license": "MIT",
@@ -36,6 +36,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
+    "assets/2usbdevice.ico",
+    "assets/2drive.ico",
+    "assets/ShellOpen.cs",
     "icon.svg",
     "README.md",
     "LICENSE",
